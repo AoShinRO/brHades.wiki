@@ -4,7 +4,7 @@
 - FreeBSD
 - Windows
 
-Ou está apenas procurando o guia de instalação do MySQL? 
+Ou está apenas procurando o guia de [instalação do MySQL](https://github.com/AoShinRO/brHades/wiki/Instalando-MySQL)? 
 
 ## Clonagem Opcional
 
