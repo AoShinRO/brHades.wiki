@@ -1,8 +1,8 @@
 ## Sistemas Operacionais Suportados
 - [Ubuntu](https://github.com/AoShinRO/brHades/wiki/Instalar-no-Ubuntu)
-- Debian
-- FreeBSD
-- Windows
+- [Debian](https://github.com/AoShinRO/brHades/wiki/Instalando-no-Debian)
+- [FreeBSD](https://github.com/AoShinRO/brHades/wiki/Instalando-no-FreeBSD)
+- [Windows](https://github.com/AoShinRO/brHades/wiki/Instalando-no-Windows)
 
 Ou está apenas procurando o guia de [instalação do MySQL](https://github.com/AoShinRO/brHades/wiki/Instalando-MySQL)? 
 
