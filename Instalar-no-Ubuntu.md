@@ -53,7 +53,7 @@ Você pode ajustar as opções de configuração conforme necessário:
 Execute o script de configuração:
 
 ```bash
-cd rathena
+cd brhades
 ./configure --enable-epoll=yes --enable-prere=no --enable-vip=no --enable-packetver=20180620 CC=gcc-10 CXX=g++-10
 ```
 
